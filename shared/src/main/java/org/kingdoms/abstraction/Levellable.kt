@@ -4,7 +4,7 @@ import org.jetbrains.annotations.Range
 
 /**
  * Anything that has levels, like turrets and structures.
- * But kingdom upgrades are not seperate objects, they exist as pure int.
+ * But kingdom upgrades are not separate objects, they exist as pure int.
  * Levels are always expected to start from 1 not 0, but some mechanism
  * might use zero or negative values to signify other states.
  */
